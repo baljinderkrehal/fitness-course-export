@@ -1,0 +1,7 @@
+[
+    {
+        "trigger": "offer_purchased",
+        "action": "subscribe_to_email_sequence",
+        "sequence_name": "Fitness Onboarding Sequence"
+    }
+]

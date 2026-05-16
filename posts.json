@@ -1,0 +1,25 @@
+[
+    {
+        "id": "post_1",
+        "title": "Welcome to Fitness Program",
+        "category_id": "cat_1",
+        "position": 1,
+        "body": "<p>Welcome to your transformation journey.</p>"
+    },
+    {
+        "id": "post_2",
+        "title": "Full Body Workout Routine",
+        "category_id": "cat_2",
+        "position": 1,
+        "body": "<p>Beginner full-body workout routine.</p>",
+        "download": "downloads/workout-plan.pdf"
+    },
+    {
+        "id": "post_3",
+        "title": "Meal Planning Basics",
+        "category_id": "cat_3",
+        "position": 1,
+        "body": "<p>Understand calories and meal prep basics.</p>",
+        "download": "downloads/nutrition-guide.pdf"
+    }
+]

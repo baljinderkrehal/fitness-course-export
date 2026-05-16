@@ -1,0 +1,9 @@
+[
+    {
+        "title": "Fitness Program Access",
+        "price": 49,
+        "currency": "USD",
+        "payment_type": "one_time",
+        "product": "Fitness"
+    }
+]

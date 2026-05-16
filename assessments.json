@@ -1,0 +1,16 @@
+[
+    {
+        "title": "Fitness Basics Quiz",
+        "questions": [
+            {
+                "question": "How many days per week should beginners train?",
+                "type": "multiple_choice",
+                "options": [
+                    "2-3 days",
+                    "6-7 days",
+                    "1 day"
+                ]
+            }
+        ]
+    }
+]

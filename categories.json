@@ -1,0 +1,17 @@
+[
+    {
+        "id": "cat_1",
+        "title": "Module 1 - Getting Started",
+        "position": 1
+    },
+    {
+        "id": "cat_2",
+        "title": "Module 2 - Workout Training",
+        "position": 2
+    },
+    {
+        "id": "cat_3",
+        "title": "Module 3 - Nutrition Plan",
+        "position": 3
+    }
+]
